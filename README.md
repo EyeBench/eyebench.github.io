@@ -6,7 +6,8 @@ This is the project website for EyeBench, presented at NeurIPS 2025.
 
 ## Links
 
-- 📄 [Paper](https://openreview.net/pdf?id=LhbYJJ3MFd)
+- 📄 [Paper (PDF)](https://eyebench.github.io/static/pdfs/eyebench_neurips2025.pdf)
+- 💬 [OpenReview](https://openreview.net/forum?id=LhbYJJ3MFd)
 - 💻 [Code Repository](https://github.com/EyeBench/eyebench)
 - 📊 [Poster](https://neurips.cc/virtual/2025/loc/san-diego/poster/121704)
 - 📖 [Documentation](https://github.com/EyeBench/eyebench#readme)
